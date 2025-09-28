@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PiviSoft - Servicios</title>
+
+  <!-- ==========================
+       CONEXIÓN AL CSS (IMPORTANTE)
+       Asegúrate de que este archivo exista en: /css/servicios.css
+       ========================== -->
+  <link rel="stylesheet" href="Estilos/servicios.css">
+  <script src="servicios.js"></script>
+
+</head>
+
+<body>
+
+<!-- 🔹 Header -->
+<header>
+  <div class="header-left">
+    <img src="images/NombreEsloganBla.png" alt="PiviSoft - Nombre y eslogan">
+  </div>
+  <nav class="header-right">
+    <a href="index.html">Inicio</a>
+    <a href="quienes.html">Quiénes Somos</a>
+    <a href="contacto.html">Contáctenos</a>
+    <a class="insta-link-header" href="https://www.instagram.com/pivisoft?igsh=bXo4dTJnOWhhN3Q1" target="_blank" rel="noopener noreferrer">
+      <img src="images/instagram.png" alt="Instagram PiviSoft">
+    </a>
+  </nav>
+</header>
+
+
+  <!-- ---------- MAIN ---------- -->
+  <main class="servicios-container">
+
+    <h1 class="titulo-servicios">Nuestros Servicios</h1>
+      <!-- GIF decorativo -->
+  <div class="gif-servicios">
+    <img src="images/decoracion.gif" alt="Decoración animada">
+  </div>
+
+    <!-- ====== CARRUSEL ======
+         Las imágenes del carrusel deben estar en /images/ (servicio1.jpg, servicio2.jpg...)
+         Cada slide ocupa 100% ancho del track.
+    -->
+    <section class="carousel" aria-label="Carrusel de servicios">
+      <div class="carousel-track" id="carouselTrack">
+        <div class="carousel-slide"><img src="images/Servicios1.png" alt="Diseño Web Visual"></div>
+        <div class="carousel-slide"><img src="images/Servicios2.png" alt="Bases de Datos SQL"></div>
+        <div class="carousel-slide"><img src="images/Servicios3.png" alt="Mantenimiento y Soporte"></div>
+        <div class="carousel-slide"><img src="images/Servicios4.png" alt="Sistemas de Información"></div>
+      </div>
+
+      <!-- Botones para navegación manual -->
+      <button class="carousel-btn prev" id="prevBtn" aria-label="Anterior">❮</button>
+      <button class="carousel-btn next" id="nextBtn" aria-label="Siguiente">❯</button>
+
+      <!-- Dots (opcional) -->
+      <div class="carousel-dots" id="carouselDots" aria-hidden="false"></div>
+    </section>
+    <h2 class="subtitulo-servicios">¡Conoce más!</h2>
+
+    <!-- ====== TARJETAS DETALLE ====== -->
+    <section class="servicios-detalle">
+      <div class="card">
+        <img src="images/Loquehacemos.png" alt="Diseño Web Visual">
+        <div class="card-content">
+          <h2>Soluciones Digitales</h2>
+          <p>En Pivisoft diseñamos páginas web visuales con interfaces modernas,
+             atractivas y totalmente adaptadas a cualquier dispositivo.
+              Nuestro objetivo es ofrecer soluciones digitales con un estilo profesional
+               que potencien la presencia en línea de cada empresa.
+              Además desarrollamos e integramos bases de datos SQL seguras, 
+              garantizando un manejo confiable de la información. Estas estructuras sólidas 
+              permiten a las empresas organizar y proteger sus datos,
+               facilitando la continuidad de sus procesos y el crecimiento de sus negocios.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/Porqueelegirnos.png" alt="Bases de Datos SQL">
+        <div class="card-content">
+          <h2>¿Por qué elegirnos?</h2>
+          <p>En Pivisoft nos enfocamos en ofrecer soluciones tecnológicas diseñadas a la medida de cada cliente. 
+            Combinamos innovación, experiencia y compromiso para garantizar resultados de calidad.
+             Nos destacamos por brindar un soporte cercano y confiable, desarrollos seguros y eficientes,
+              y un enfoque orientado a potenciar el crecimiento digital de tu empresa. Con nosotros, 
+              no solo adquieres un servicio, sino un aliado estratégico para alcanzar tus objetivos.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+<!-- 🔹 Footer -->
+<footer>
+  <div class="footer-left">
+    <img src="images/NombreEsloganBla.png" alt="PiviSoft - Nombre y eslogan">
+  </div>
+  <div class="footer-center">
+    <p>© 2025 PiviSoft. Todos los derechos reservados.</p>
+  </div>
+  <div class="footer-right">
+    <a class="insta-link-footer" href="https://www.instagram.com/pivisoft?igsh=bXo4dTJnOWhhN3Q1" target="_blank" rel="noopener noreferrer">
+      <img src="images/instagram.png" alt="Instagram PiviSoft">
+    </a>
+  </div>
+</footer>
+
+</body>
+</html>
+
